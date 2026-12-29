@@ -1,45 +1,58 @@
-# Superstore Sales & Profit Dashboard
+# Superstore Sales & Data Analytics Portfolio
 
-## Project Overview
-This project presents an interactive Sales and Profit Analysis Dashboard created using Microsoft Excel. It analyzes Superstore sales data to identify business trends, regional performance, category-wise sales, and profitability.
+A practical data analytics portfolio built with the Superstore sales dataset. This repository includes an interactive Microsoft Excel dashboard and a SQLite project demonstrating relational database design and SQL analysis.
 
-## Tools & Technologies
-- Microsoft Excel
-- PivotTables
-- PivotCharts
-- Slicers
-- Excel Formulas
-- Data Visualization
+## Projects
+
+### 1. Excel Sales & Profit Dashboard
+An interactive dashboard for exploring sales, profit, category performance, regional results, and monthly trends.
+
+**Tools:** Microsoft Excel, PivotTables, PivotCharts, slicers, and formulas.
+
+Files:
+- [Excel dashboard workbook](Excel-Assignment/Superstore_Sales_dashboard.xlsx)
+- [Dashboard preview](Excel-Assignment/SUPERSTORE_DASHBOARD.png)
+
+### 2. SQL Joins, GROUP BY & Subqueries
+A SQLite database split into Customers, Products, and Orders tables, with primary and foreign key relationships. The SQL assignment contains 12 analytical queries covering:
+
+- INNER JOIN and LEFT JOIN
+- GROUP BY and HAVING
+- Monthly revenue and profit
+- Top five customers by profit
+- Above-average product sales
+- CASE-based profit/loss classification
+- Products with negative total profit
+
+**Tools:** SQL, SQLite, DB Browser for SQLite.
+
+Files:
+- [Database schema and table setup](SQL-Assignment/SQL_Schema.sql)
+- [12 SQL analysis queries](SQL-Assignment/SQL_Joins_Subqueries.sql)
+- [SQLite database](SQL-Assignment/Superstore_Sales.db)
+- [SQL assignment ZIP](SQL-Assignment/SQL_Assignment.zip)
+- [Query result screenshots](SQL-Assignment/Screenshots/)
 
 ## Dataset
-- Dataset: Superstore Sales Dataset
-- Total Records: 9,994
-- Key Fields: Order Date, Ship Date, Region, Category, Sales, Profit
+Superstore sales dataset containing 9,994 order-line records. The SQL schema derives customer and product dimension tables and an orders fact table from the source sales table.
 
-## Dashboard Features
-- Total Sales KPI
-- Total Profit KPI
-- Total Orders KPI
-- Profit Margin KPI
-- Monthly Sales Trend (Line Chart)
-- Sales by Category (Bar Chart)
-- Sales Share by Category (Pie Chart)
-- Sales and Profit by Region (Combo Chart)
-- Interactive Region and Category Slicers
+## Repository Structure
 
-## Key Business Insights
-1. **West Region:** Generated the highest sales of $725,457.82 and profit of $108,418.45.
-2. **Technology:** Recorded the highest category sales of $836,154.03.
-3. **Furniture:** Generated $741,999.80 in sales but only $18,451.27 in profit, indicating lower profitability.
-4. **Technology Profit:** Generated the highest category profit of $145,454.95.
-5. **Central Region:** Had the lowest profit margin, approximately 7.92%.
+```text
+superstore_sales_dashboard/
+├── README.md
+├── Excel-Assignment/
+│   ├── Superstore_Sales_dashboard.xlsx
+│   └── SUPERSTORE_DASHBOARD.png
+└── SQL-Assignment/
+    ├── SQL_Schema.sql
+    ├── SQL_Joins_Subqueries.sql
+    ├── Superstore_Sales.db
+    ├── SQL_Assignment.zip
+    └── Screenshots/
+        ├── 01_Table_Verification.png
+        └── 02–13_query_result_screenshots.png
+```
 
-## Project Files
-- `Superstore_Sales_Dashboard.xlsx` – Excel dashboard and analysis.
-- `Superstore_Dashboard.png` – Dashboard preview.
-
-## Objective
-To transform raw sales data into meaningful business insights through Excel data analysis and interactive visualization.
-
-
-Created as a Data Analytics & Business Intelligence project.
+## Purpose
+To demonstrate practical skills in spreadsheet-based analysis, dashboard development, relational database design, SQL querying, and communicating business insights.
