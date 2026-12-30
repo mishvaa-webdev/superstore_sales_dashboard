@@ -32,6 +32,11 @@ The later SQL task uses Customers, Products, and Orders tables with primary/fore
 
 **Run order:** Confirm the original `sales` table exists, run `SQL_Schema.sql`, then run `SQL_Joins_Subqueries.sql`. The revised scripts still need to be executed and validated in DB Browser, and screenshots should then be refreshed to match the final results.
 
+### 4. Python and Jupyter for Analysts
+A beginner-friendly Jupyter Notebook covering variables, lists, dictionaries, loops, functions, and CSV reading with Python's built-in `csv` module. It calculates row counts, column names, and numeric totals without Pandas.
+
+- [Open Python for Analysts notebook](Python-Jupyter-Analyst/Python_for_Analysts.ipynb)
+
 ## Dataset
 Superstore sales dataset containing 9,994 order-line records.
 
