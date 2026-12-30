@@ -1,6 +1,6 @@
 # Superstore Sales & Data Analytics Portfolio
 
-A practical data analytics portfolio built with the Superstore sales dataset. This repository includes an interactive Microsoft Excel dashboard and a SQLite project demonstrating relational database design and SQL analysis.
+A practical data analytics portfolio built with the Superstore sales dataset. This repository includes an Excel dashboard and two separate SQL assignments.
 
 ## Projects
 
@@ -9,26 +9,31 @@ An interactive dashboard for exploring sales, profit, category performance, regi
 
 **Tools:** Microsoft Excel, PivotTables, PivotCharts, slicers, and formulas.
 
-Files:
 - [Excel dashboard workbook](Excel-Assignment/Superstore_Sales_dashboard.xlsx)
 - [Dashboard preview](Excel-Assignment/SUPERSTORE_DASHBOARD.png)
 
-### 2. SQL Joins, GROUP BY & Subqueries
-A SQLite database split into Customers, Products, and Orders tables, with primary and foreign key relationships. The SQL scripts include 14 analysis and data-quality queries covering INNER JOIN, LEFT JOIN (including a no-order test customer), GROUP BY, HAVING, ISO date-based monthly revenue, product-name consistency checks, subqueries, CASE, and combined filters.
+### 2. Basic SQL Assignment — 15 Queries
+The earlier SQL task covering SELECT, WHERE, ORDER BY, LIMIT, DISTINCT, LIKE, BETWEEN, and IN.
+
+- [Basic SQL assignment folder](SQL-Assignment/Basic-SQL/)
+
+The original ZIP, SQL file, and 15 screenshots are to be added to this folder separately.
+
+### 3. SQL Joins & Relational Database Assignment
+The later SQL task uses Customers, Products, and Orders tables with primary/foreign-key relationships. The scripts cover INNER JOIN, LEFT JOIN (including a no-order test customer), GROUP BY, HAVING, subqueries, CASE, and data-quality checks.
 
 **Tools:** SQL, SQLite, DB Browser for SQLite.
 
-Files:
-- [Database schema and table setup](SQL-Assignment/SQL_Schema.sql)
-- [SQL analysis queries](SQL-Assignment/SQL_Joins_Subqueries.sql)
-- [SQLite database](SQL-Assignment/Superstore_Sales.db)
-- [SQL assignment folder](SQL-Assignment/)
-- [Query result screenshots](SQL-Assignment/Screenshots/)
+- [SQL JOIN assignment folder](SQL-Assignment/SQL-Joins/)
+- [Schema and table setup](SQL-Assignment/SQL-Joins/SQL_Schema.sql)
+- [SQL analysis queries](SQL-Assignment/SQL-Joins/SQL_Joins_Subqueries.sql)
+- [SQLite database](SQL-Assignment/SQL-Joins/Superstore_Sales.db)
+- [Query screenshots](SQL-Assignment/SQL-Joins/Screenshots/)
 
-**Run order:** First run SQL_Schema.sql against the original sales table, then run SQL_Joins_Subqueries.sql. The schema rebuilds the relational tables, normalises dates to YYYY-MM-DD, and inserts a test customer with no orders. Re-capture screenshots after executing the revised scripts so the evidence matches the updated queries.
+**Run order:** Confirm the original `sales` table exists, run `SQL_Schema.sql`, then run `SQL_Joins_Subqueries.sql`. The revised scripts still need to be executed and validated in DB Browser, and screenshots should then be refreshed to match the final results.
 
 ## Dataset
-Superstore sales dataset containing 9,994 order-line records. The SQL schema derives customer and product dimension tables and an orders fact table from the source sales table.
+Superstore sales dataset containing 9,994 order-line records.
 
 ## Repository Structure
 
@@ -38,10 +43,14 @@ Superstore sales dataset containing 9,994 order-line records. The SQL schema der
     │   ├── Superstore_Sales_dashboard.xlsx
     │   └── SUPERSTORE_DASHBOARD.png
     └── SQL-Assignment/
-        ├── SQL_Schema.sql
-        ├── SQL_Joins_Subqueries.sql
-        ├── Superstore_Sales.db
-        └── Screenshots/
+        ├── Basic-SQL/
+        │   └── README.md
+        └── SQL-Joins/
+            ├── README.md
+            ├── SQL_Schema.sql
+            ├── SQL_Joins_Subqueries.sql
+            ├── Superstore_Sales.db
+            └── Screenshots/
 
 ## Purpose
 To demonstrate practical skills in spreadsheet-based analysis, dashboard development, relational database design, SQL querying, and communicating business insights.
