@@ -1,11 +1,11 @@
 # Python and Jupyter for Data Analysts
 
 **Internship task:** Python and Jupyter for Analysts  
-**Project:** CSV inspection and basic analysis using core Python (without Pandas)
+**Project:** Real Superstore CSV analysis using core Python (without Pandas)
 
 ## Notebook
 
-Open [`Python_for_Analysts.ipynb`](./Python_for_Analysts.ipynb) to view the complete practical notebook.
+Open [Python_for_Analysts.ipynb](./Python_for_Analysts.ipynb) to view the practical notebook.
 
 ## Topics covered
 
@@ -13,24 +13,27 @@ Open [`Python_for_Analysts.ipynb`](./Python_for_Analysts.ipynb) to view the comp
 2. Lists and dictionaries
 3. `for` loops
 4. Reusable functions
-5. Creating and reading CSV files with Python's built-in `csv` module
-6. Returning CSV row count, column names, and numeric column totals
-7. Optional analysis of the Superstore dataset
+5. Reading CSV files with Python's built-in `csv` module
+6. Returning actual row count, column names, and numeric column totals
+7. Grouping product sales and displaying the top 5 products by total sales
+8. Adding short business notes to explain the results
 
 ## Requirements
 
 - Python 3
 - Jupyter Notebook / JupyterLab
-- No Pandas is used in this task
+- Real Superstore CSV file named `Superstore_cleaned.csv`
+- Pandas is not used in this task
 
 ## Run locally in VS Code
 
 1. Open this folder in VS Code.
-2. Open `Python_for_Analysts.ipynb`.
-3. Select the installed Python 3 kernel.
-4. Run the notebook cells from top to bottom.
+2. Place `Superstore_cleaned.csv` in the same folder as the notebook.
+3. Open `Python_for_Analysts.ipynb`.
+4. Select the installed Python 3 kernel.
+5. Run all cells from top to bottom.
 
-The notebook creates a small demonstration CSV automatically, so it can run without an external dataset. To analyse the Superstore data, place `Superstore_cleaned.csv` in the same folder as the notebook; the final analysis cell will use it automatically when found.
+The notebook deliberately stops with a clear error if the real dataset is missing. It does not silently substitute a small sample file, so the displayed analysis is based on the actual Superstore CSV.
 
 ## Main function
 
@@ -39,8 +42,9 @@ The notebook creates a small demonstration CSV automatically, so it can run with
 - `row_count`: number of data rows, excluding the header
 - `column_names`: CSV header names
 - `totals`: totals for numeric columns
+- `rows`: records used for the top-product calculation
 
-The function uses Python's built-in `csv` module and does not use Pandas.
+The notebook calculates Sales, Profit, and Quantity totals and ranks the top five products by combined Sales. The business notes explain what each result means and clarify that high sales do not automatically mean high profit.
 
 ## Submission
 
